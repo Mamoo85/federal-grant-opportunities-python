@@ -1,0 +1,309 @@
+{
+  "actor": "transparent_meteorite/federal-grants-contracts",
+  "note": "5 real rows copied unchanged from a saved actor run dated 2026-11-10. Not a live feed.",
+  "rows": [
+    {
+      "source": "grants.gov",
+      "recordType": "opportunity",
+      "opportunityNumber": "26-503",
+      "awardId": null,
+      "title": "Artificial Intelligence and Cybersecurity Education Innovation and Scholarship for Service (CyberAI SFS)",
+      "description": "Government and the nation face a talent shortfall in artificial intelligence (AI) and cybersecurity. The CyberAICorps Scholarship for Service ( CyberAI SFS ) program welcomes proposals that address AI and cybersecurity education and workforce development. CyberAI refers to using AI in cybersecurity as well as providing security and resilience for AI systems.\n\nThe Scholarship Track provides funding to establish, or to continue, scholarship for service programs with integrated AI and cybersecurity components (CyberAI). Scholarship recipients must be U.S. citizens or lawful permanent residents and work after graduation in the AI or cybersecurity mission of a government organization for a period of at least the length of the scholarship.\n\nThe Innovation Track supports projects that enhance preparation of AI and/or cybersecurity professionals. Projects may expand existing educational opportunities, curricula, degree programs, educational pathways, methods and interventions, and partnerships among institutions of higher education, government, and employers.\n\nTwo statutes authorize this program: 15 USC &sect;7442 (cybersecurity) and 42 USC &sect;18993 (AI). CyberAI SFS aligns with the Executive Order 14277 to prioritize AI within scholarship for service programs. CyberAI is managed by NSF&rsquo;s Directorate for STEM Education in collaboration with the U.S. Office of Personnel Management (OPM) and U.S. Department of Homeland Security (DHS).",
+      "agency": "U.S. National Science Foundation",
+      "subAgency": "U.S. National Science Foundation",
+      "agencyCode": "NSF",
+      "status": "posted",
+      "postedDate": "2026-02-04",
+      "closeDate": "2027-04-05",
+      "daysUntilClose": 146,
+      "archiveDate": "2027-08-19",
+      "amount": null,
+      "amountCeiling": 2500000,
+      "amountFloor": 300000,
+      "estimatedFunding": 2500000,
+      "numberOfAwards": 25,
+      "costSharing": false,
+      "recipient": null,
+      "recipientCity": null,
+      "recipientState": null,
+      "placeOfPerformanceState": null,
+      "naicsCode": null,
+      "naicsDescription": null,
+      "pscCode": null,
+      "pscDescription": null,
+      "assistanceListings": [
+        "47.076"
+      ],
+      "awardType": null,
+      "fundingInstruments": [
+        "Grant"
+      ],
+      "fundingCategories": [
+        "Science and Technology and other Research and Development"
+      ],
+      "eligibleApplicants": [
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "url": "https://www.grants.gov/search-results-detail/361238",
+      "apiReference": "https://api.grants.gov/v1/api/fetchOpportunity (opportunityId=361238)",
+      "matchedKeyword": "cybersecurity",
+      "solicitationNumber": "26-503",
+      "noticeType": "synopsis",
+      "setAside": null,
+      "responseDeadline": "2027-04-05",
+      "pointsOfContact": [
+        {
+          "name": "U.S. National Science Foundation",
+          "phone": "703-292-4203"
+        }
+      ],
+      "naicsCodes": [],
+      "department": "U.S. National Science Foundation",
+      "office": "U.S. National Science Foundation",
+      "retrievedAt": "2026-11-10T11:40:04.208Z"
+    },
+    {
+      "source": "grants.gov",
+      "recordType": "opportunity",
+      "opportunityNumber": "HQ003425NFOEASD03",
+      "awardId": null,
+      "title": "Department of War Cyber Service Academy (DoW CSA)",
+      "description": "See the \"Related Documents\" and \"Package\" tabs for the complete application package, including the full text of the Notice of Funding Opportunity.\n\nThe Department of War (DoW) Cyber Service Academy (CSA) is authorized by Chapter 112 of Title 10, United States Code, Section 2200. The purpose of the program is to support the recruitment of new cyber talent and the retention of current highly skilled professionals within the DoW cyber workforce. Additionally, this program serves to enhance the national pipeline for the development of cyber personnel by providing grants to institutions of higher education.\n\nRegionally and nationally accredited U.S. institutions of higher education, designated under the National Centers of Academic Excellence in Cybersecurity (NCAE-C) and known as National Centers of Academic Excellence in Cyber Defense, Research, and/or Cyber Operations (hereinafter referred to as designated institutions) are invited to submit proposals for developing and managing a full-time, institution-based, grant-funded scholarship program in cyber-related disciplines for Academic Year 2026-2027.\n\nConsistent with 10 U.S.C. 2200b, proposals to this solicitation may also request modest collateral support for purposes of institutional capacity building to include faculty development, laboratory improvements, and/or curriculum development, in cyber-related topics to providing a strong foundation for a DoW CSA.",
+      "agency": "Department of Defense",
+      "subAgency": "Washington Headquarters Services",
+      "agencyCode": "DOD-WHS",
+      "status": "posted",
+      "postedDate": "2025-01-23",
+      "closeDate": "2030-01-22",
+      "daysUntilClose": 1169,
+      "archiveDate": "2030-02-21",
+      "amount": null,
+      "amountCeiling": 20000000,
+      "amountFloor": 50000,
+      "estimatedFunding": null,
+      "numberOfAwards": 75,
+      "costSharing": false,
+      "recipient": null,
+      "recipientCity": null,
+      "recipientState": null,
+      "placeOfPerformanceState": null,
+      "naicsCode": null,
+      "naicsDescription": null,
+      "pscCode": null,
+      "pscDescription": null,
+      "assistanceListings": [
+        "12.902"
+      ],
+      "awardType": null,
+      "fundingInstruments": [
+        "Grant"
+      ],
+      "fundingCategories": [
+        "Education"
+      ],
+      "eligibleApplicants": [
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "url": "https://www.grants.gov/search-results-detail/358380",
+      "apiReference": "https://api.grants.gov/v1/api/fetchOpportunity (opportunityId=358380)",
+      "matchedKeyword": "cybersecurity",
+      "solicitationNumber": "HQ003425NFOEASD03",
+      "noticeType": "synopsis",
+      "setAside": null,
+      "responseDeadline": "2030-01-22",
+      "pointsOfContact": [
+        {
+          "name": "Jonathan Bertsch Grantor",
+          "phone": "7035453559"
+        }
+      ],
+      "naicsCodes": [],
+      "department": "Department of Defense",
+      "office": "Washington Headquarters Services",
+      "retrievedAt": "2026-11-10T11:40:05.288Z"
+    },
+    {
+      "source": "grants.gov",
+      "recordType": "opportunity",
+      "opportunityNumber": "DE-FOA-0002265",
+      "awardId": null,
+      "title": "University Nuclear Leadership Program&ndash; Scholarship and Fellowship Support",
+      "description": "A. STATEMENT OF OBJECTIVES\nThis Funding Opportunity Announcement (FOA) is to award multiple cooperative agreements to accredited United States (U.S.) two- and four-year colleges and universities (Institutions of Higher Education (IHEs)) to receive and administer scholarship and fellowship funding—provided through the University Nuclear Leadership Program (UNLP) and as administered by the Department of Energy, Office of Nuclear Energy (DOE-NE)—on behalf of selected students attending these U.S. IHEs. The selection of students to receive scholarships and fellowships through the program will occur via a separate DOE-NE process.\n\nA.1 BACKGROUND AND OBJECTIVES\nUNLP works to attract qualified nuclear science and engineering students (NS&E) to nuclear energy professions by providing undergraduate level scholarships and graduate level fellowships. The scholarships and fellowships are focused on two-, four-year, and graduate programs in science and engineering disciplines related to nuclear energy such as nuclear engineering, mechanical engineering, electrical engineering, chemistry, health physics, nuclear materials science, radiochemistry, applied nuclear physics, nuclear policy, radiation protection technology, nuclear power technology, nuclear maintenance technology, nuclear engineering technology, computer science, cybersecurity, nuclear safety, nuclear operations, mechanical and electrical maintenance, and radiation protection.\n\nNE’s mission is to advance nuclear energy science and technology to meet U.S. energy, environmental, and economic needs. NE has identified the following goals to address challenges in the nuclear energy sector, help realize the potential of advanced technology, and leverage the unique role of the government in spurring innovation:\n\n• Keep existing U.S. nuclear reactors operating\n• Deploy new nuclear reactors\n• Secure and sustain our nuclear fuel cycle\n• Expand international nuclear energy cooperation\n\nCollectively, all NE-sponsored activities support the Department’s priorities to combat the climate crisis, create clean energy jobs with the free and fair chance to join a union and bargain collectively, and promote equity and environmental justice by delivering innovative clean energy technologies for nuclear energy systems.\n\nUNLP supports NE’s Nuclear Energy University Program (NEUP), which enables outstanding, cutting-edge, and innovative research at U.S. IHEs through the following:\n\n• Integrating research and development (R&D) at U.S. IHEs, national laboratories, and industry to revitalize nuclear education and support NE’s Programs\n• Attracting the brightest students to the nuclear professions and supporting the nation’s intellectual capital in science and engineering disciplines\n• Improving U.S. IHE’s infrastructure for conducting R&D and educating students\n• Facilitating knowledge transfer to the next generation of workers\n\nEducating undergraduate and graduate students in NS&E will:\n\n• Support the ongoing need for personnel who can develop and maintain the nation’s nuclear power technology\n• Enhance the R&D capabilities of U.S. IHEs\n• Fulfill national demand for highly trained scientists and engineers to work in NS&E areas",
+      "agency": "Department of Energy",
+      "subAgency": "Idaho Field Office",
+      "agencyCode": "DOE-ID",
+      "status": "posted",
+      "postedDate": "2020-10-15",
+      "closeDate": "2030-10-14",
+      "daysUntilClose": 1434,
+      "archiveDate": "2030-11-15",
+      "amount": null,
+      "amountCeiling": 3000000,
+      "amountFloor": null,
+      "estimatedFunding": 50000000,
+      "numberOfAwards": 80,
+      "costSharing": false,
+      "recipient": null,
+      "recipientCity": null,
+      "recipientState": null,
+      "placeOfPerformanceState": null,
+      "naicsCode": null,
+      "naicsDescription": null,
+      "pscCode": null,
+      "pscDescription": null,
+      "assistanceListings": [
+        "81.121"
+      ],
+      "awardType": null,
+      "fundingInstruments": [
+        "Cooperative Agreement"
+      ],
+      "fundingCategories": [
+        "Energy"
+      ],
+      "eligibleApplicants": [
+        "Private institutions of higher education",
+        "Public and State controlled institutions of higher education"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "url": "https://www.grants.gov/search-results-detail/329436",
+      "apiReference": "https://api.grants.gov/v1/api/fetchOpportunity (opportunityId=329436)",
+      "matchedKeyword": "cybersecurity",
+      "solicitationNumber": "DE-FOA-0002265",
+      "noticeType": "synopsis",
+      "setAside": null,
+      "responseDeadline": "2030-10-14",
+      "pointsOfContact": [
+        {
+          "name": "Andrew J Ford Grantor",
+          "phone": "208-526-3059"
+        }
+      ],
+      "naicsCodes": [],
+      "department": "Department of Energy",
+      "office": "Idaho Field Office",
+      "retrievedAt": "2026-11-10T11:40:05.821Z"
+    },
+    {
+      "source": "grants.gov",
+      "recordType": "opportunity",
+      "opportunityNumber": "HR001126S0011",
+      "awardId": null,
+      "title": "Information Processing Techniques Office Office-Wide",
+      "description": "This Broad Agency Announcement (BAA) seeks revolutionary research ideas for topics not being addressed by ongoing IPTO programs or other published solicitations.\n\nPotential proposers are highly encouraged to visit the IPTO technical office page (https://www.darpa.mil/about/offices/ipto) to view current and upcoming IPTO programs and solicitations in order to avoid proposing efforts that duplicate existing activities or that are responsive to other published IPTO solicitations.",
+      "agency": "Department of Defense",
+      "subAgency": "DARPA - Information Processing Technologies Office",
+      "agencyCode": "DOD-DARPA-IPTO",
+      "status": "posted",
+      "postedDate": "2026-06-22",
+      "closeDate": "2027-06-22",
+      "daysUntilClose": 224,
+      "archiveDate": "2027-07-22",
+      "amount": null,
+      "amountCeiling": null,
+      "amountFloor": null,
+      "estimatedFunding": null,
+      "numberOfAwards": null,
+      "costSharing": false,
+      "recipient": null,
+      "recipientCity": null,
+      "recipientState": null,
+      "placeOfPerformanceState": null,
+      "naicsCode": null,
+      "naicsDescription": null,
+      "pscCode": null,
+      "pscDescription": null,
+      "assistanceListings": [
+        "12.910"
+      ],
+      "awardType": null,
+      "fundingInstruments": [
+        "Cooperative Agreement",
+        "Grant",
+        "Other",
+        "Procurement Contract"
+      ],
+      "fundingCategories": [
+        "Science and Technology and other Research and Development"
+      ],
+      "eligibleApplicants": [
+        "Others (see text field entitled \"Additional Information on Eligibility\" for clarification)"
+      ],
+      "startDate": null,
+      "endDate": null,
+      "url": "https://www.grants.gov/search-results-detail/362905",
+      "apiReference": "https://api.grants.gov/v1/api/fetchOpportunity (opportunityId=362905)",
+      "matchedKeyword": "cybersecurity",
+      "solicitationNumber": "HR001126S0011",
+      "noticeType": "synopsis",
+      "setAside": null,
+      "responseDeadline": "2027-06-22",
+      "pointsOfContact": [
+        {
+          "name": "DARPA - Information Processing Technologies Office",
+          "phone": "571-218-4375"
+        }
+      ],
+      "naicsCodes": [],
+      "department": "Department of Defense",
+      "office": "DARPA - Information Processing Technologies Office",
+      "retrievedAt": "2026-11-10T11:40:09.844Z"
+    },
+    {
+      "source": "grants.gov",
+      "recordType": "opportunity",
+      "opportunityNumber": "23-PHL-NOFO-EV",
+      "awardId": null,
+      "title": "2023 Emerging Voices Small Grants Program",
+      "description": null,
+      "agency": "Department of State",
+      "subAgency": "U.S. Mission to the Philippines",
+      "agencyCode": "DOS-PHL",
+      "status": "forecasted",
+      "postedDate": "2023-04-24",
+      "closeDate": null,
+      "daysUntilClose": null,
+      "archiveDate": null,
+      "amount": null,
+      "amountCeiling": null,
+      "amountFloor": null,
+      "estimatedFunding": null,
+      "numberOfAwards": null,
+      "costSharing": null,
+      "recipient": null,
+      "recipientCity": null,
+      "recipientState": null,
+      "placeOfPerformanceState": null,
+      "naicsCode": null,
+      "naicsDescription": null,
+      "pscCode": null,
+      "pscDescription": null,
+      "assistanceListings": [
+        "19.040"
+      ],
+      "awardType": null,
+      "fundingInstruments": [],
+      "fundingCategories": [],
+      "eligibleApplicants": [],
+      "startDate": null,
+      "endDate": null,
+      "url": "https://www.grants.gov/search-results-detail/347707",
+      "apiReference": "https://api.grants.gov/v1/api/fetchOpportunity (opportunityId=347707)",
+      "matchedKeyword": "cybersecurity",
+      "solicitationNumber": "23-PHL-NOFO-EV",
+      "noticeType": "forecast",
+      "setAside": null,
+      "responseDeadline": null,
+      "pointsOfContact": [],
+      "naicsCodes": [],
+      "department": "Department of State",
+      "office": "U.S. Mission to the Philippines",
+      "retrievedAt": "2026-11-10T11:40:04.608Z"
+    }
+  ]
+}
